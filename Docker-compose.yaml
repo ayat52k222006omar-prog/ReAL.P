@@ -1,0 +1,12 @@
+services:
+  frontend:
+    image: ayatkamal522006/realp-webapp:1.0
+    container_name: realp-frontend
+    ports:
+      - "8080:80"
+
+  backend:
+    image: ayatkamal522006/real-p-backend:1.0
+    container_name: realp-backend
+    ports:
+      - "5000:5000"

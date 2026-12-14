@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: realp-container
-          image: ayatkamal522006/realp-webapp:1.0
+          image:  ayatkamal522006/realp-webapp:1.0
           ports:
             - containerPort: 80
